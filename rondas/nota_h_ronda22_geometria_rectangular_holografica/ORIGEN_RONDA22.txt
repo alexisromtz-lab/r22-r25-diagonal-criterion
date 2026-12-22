@@ -1,0 +1,40 @@
+ORIGEN ARCHIVO — RONDA 22 (geometria rectangular/holografica bloque x orbita)
+
+Fecha: 2026-12-21
+Tipo: hipotesis + verificacion autocontenida + recibo + pruebas
+
+Origen de trabajo:
+  /private/tmp/commandcode-503/-Users-marlene/9ad2d629-12e1-49c3-b87f-89dd831a7b5b/scratchpad/probe22/
+
+Destino durable:
+  /Users/marlene/archivo-frio/nota_h_ronda22_geometria_rectangular_holografica/
+
+Dependencia de datos:
+  clases_r16_445.json — 64 clases exactas R16 (sha256
+  837198fc49f569b3f99a0adbbf640f4c359848bd2b303be477571188d60c7a2e),
+  copia identica a la usada en R21.
+
+Hipotesis H_RECTANGULAR_SIMETRICO:
+  Para subgrupos simetricos S^3 de U_9^3 (S de orden 6,3,2) sobre R5/Z27,
+  cada componente conexa del grafo bloque x orbita es K_(b,o) completa con
+  peso de interseccion constante w. beta=E-V+C=sum (b-1)(o-1).
+  Grupo completo U_9^3: bosque de estrellas beta=0. Subgrupos asimetricos:
+  rompen rectangularidad y constancia de pesos (frontera de validez).
+
+Contenido:
+  sonda_h_ronda22.py        — verifica 6 grupos x 2 subconjuntos (445/117).
+  resultado_h_ronda22.json  — resultados completos.
+  NOTA_H_RONDA22.md         — hipotesis, tablas, geometria, mercado, R23.
+  salida_h_ronda22.txt      — log final (ALL_CHECKS_PASSED, 3.83 s).
+  test_ronda22.py           — 6 tests unittest (RC 0).
+  clases_r16_445.json       — entrada compacta de clases exactas R16.
+  SHA256SUMS_h_ronda22.txt  — sellos de los 5 archivos nucleares.
+
+Estado:
+  sim_full_S_ord6 (U9^3): beta=0, rect=True, star=True en 445 y 117.
+  sim_S_ord3: beta=12 en 445 (6 x K_(3,2)w1), beta=0 en sat.
+  sim_S_ord2: beta=18 en 445 y sat (3 x K_(4,3)w1).
+  asimetricos col0/pair01: beta=36 (445) y beta=20 (sat), rect=False.
+  Control diagonal: beta=0, star (accion trivial).
+  Sin cambios en repos de producto, sin commit ni push.
+  MANIFEST.sha256 contiene los hashes de todos los ficheros del directorio.

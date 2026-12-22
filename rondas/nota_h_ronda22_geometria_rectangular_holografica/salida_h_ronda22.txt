@@ -1,0 +1,15 @@
+// sim_full_S_ord6      universo_445  B=324 O=103 V=427 E=358 C=69 beta=0 rect=True wc=True star=True
+// sim_full_S_ord6      saturado_117  B=69 O=19 V=88 E=78 C=10 beta=0 rect=True wc=True star=True
+// sim_S_ord3           universo_445  B=324 O=241 V=565 E=421 C=156 beta=12 rect=True wc=True star=False
+// sim_S_ord3           saturado_117  B=69 O=49 V=118 E=93 C=25 beta=0 rect=True wc=True star=True
+// sim_S_ord2           universo_445  B=324 O=163 V=487 E=382 C=123 beta=18 rect=True wc=True star=False
+// sim_S_ord2           saturado_117  B=69 O=39 V=108 E=102 C=24 beta=18 rect=True wc=True star=False
+// ctrl_diagonal_ord6   universo_445  B=324 O=445 V=769 E=445 C=324 beta=0 rect=True wc=True star=True
+// ctrl_diagonal_ord6   saturado_117  B=69 O=117 V=186 E=117 C=69 beta=0 rect=True wc=True star=True
+// asym_col0_ord6       universo_445  B=324 O=185 V=509 E=415 C=130 beta=36 rect=False wc=False star=False
+// asym_col0_ord6       saturado_117  B=69 O=41 V=110 E=107 C=23 beta=20 rect=False wc=False star=False
+// asym_pair01_simul_ord6 universo_445  B=324 O=185 V=509 E=415 C=130 beta=36 rect=False wc=False star=False
+// asym_pair01_simul_ord6 saturado_117  B=69 O=41 V=110 E=107 C=23 beta=20 rect=False wc=False star=False
+// veredictos: {"simetricos_rectangulares_todos": true, "simetricos_peso_constante_todos": true, "simetricos_completos_bipartitos_todos": true, "simetricos_beta_eq_suma_poligonal_todos": true, "grupo_completo_bosque_estrellas_beta_0": true, "asimetricos_rompen_rectangularidad": true, "asimetricos_rompen_peso_constante": true, "orbitas_homogeneas_Dvis_todos": true, "n_grupos": 6}
+// ALL_CHECKS_PASSED
+// escrito /private/tmp/commandcode-503/-Users-marlene/9ad2d629-12e1-49c3-b87f-89dd831a7b5b/scratchpad/probe22/resultado_h_ronda22.json en 3.83 s

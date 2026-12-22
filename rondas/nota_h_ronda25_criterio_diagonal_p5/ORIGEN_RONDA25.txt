@@ -1,0 +1,31 @@
+ORIGEN ARCHIVO — RONDA 25 (corolario diagonal exacto p=5 y contraste R5)
+
+Fecha: 2026-12-22
+Tipo: corolario exacto por re-analisis de JSON sellados + tests + sellado
+
+Dependencias (solo lectura; manifiestos verificados por el script):
+  /Users/marlene/archivo-frio/nota_h_ronda24_heldout_p5_523/resultado_h_ronda24.json
+  /Users/marlene/archivo-frio/nota_h_ronda23_normalidad_perm3/resultado_h_ronda23.json
+
+Destino durable:
+  /Users/marlene/archivo-frio/nota_h_ronda25_criterio_diagonal_p5/
+
+Resultado literal:
+  R24 (5,2,3): 120 subgrupos; D={(1,h,h):h in U25}, |D|=20, 6 subgrupos
+  de ordenes 1,2,4,5,10,20; G<=D <=> rect∧wc (6/120 pasan; 0 excepciones).
+  R23 (R5/Z27): 30 subgrupos; D={(1,h,h):h in U9}, |D|=6, 4 subgrupos;
+  pasan 12/30, pero solo 2/4 dentro de D; fuera de D pasan 10;
+  la equivalencia diagonal NO se cumple en R5.
+
+Contenido:
+  verificar_criterio_diagonal.py - reconstruye subgrupos desde JSON, verifica
+                                   manifiestos, calcula D y equivalencia.
+  resultado_h_ronda25.json       - resultados R24/R23 y contraste.
+  salida_h_ronda25.txt           - log literal (ALL_CHECKS_PASSED).
+  NOTA_H_RONDA25.md              - corolario, contraste y demarcacion.
+  test_ronda25.py                - 3 tests unittest (RC 0).
+  SHA256SUMS_h_ronda25.txt       - sellos nucleares.
+  MANIFEST.sha256                - hashes de todos los ficheros.
+
+Estado:
+  Sin cambios en R23/R24; sin commit ni push; sin tocar repos de producto.

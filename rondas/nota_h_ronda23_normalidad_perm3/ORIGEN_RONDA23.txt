@@ -1,0 +1,63 @@
+ORIGEN ARCHIVO — RONDA 23 (H_NORMALIDAD_PERM3, censo 30 subgrupos y anatomia R16)
+
+Fecha: 2026-12-21
+Tipo: hipotesis + verificacion autocontenida + censo exhaustivo + recibo + pruebas
+
+Origen de trabajo:
+  /private/tmp/commandcode-503/-Users-marlene/24f8e067-fb8a-496e-80a5-b8e1851ea78f/scratchpad/r23/
+
+Destino durable:
+  /Users/marlene/archivo-frio/nota_h_ronda23_normalidad_perm3/
+
+Dependencia de datos:
+  clases_r16_445.json — 64 clases exactas R16 (sha256
+  837198fc49f569b3f99a0adbbf640f4c359848bd2b303be477571188d60c7a2e),
+  copia identica a la usada en R21/R22.
+
+Hipotesis evaluada:
+  H_NORMALIDAD_PERM3: la rectangularidad con peso constante de la incidencia
+  bloque x orbita valdria para subgrupos Perm(3)-invariantes de P(U_9^3), no
+  solo para cubos S^3. Regla preinscrita: adoptar si L_0 y P(C_2^3)xL0 son
+  rect=True con peso constante y ambos ejes puros rompen.
+
+Resultado literal:
+  L_0 y P(C_2^3)xL0: rect=True, peso constante (beta 12/0 y 0/0).
+  eje_2=<(8,1,1)> (manso): rompe rect y peso (beta 24/12).
+  eje_3=<(4,1,1)> (Bockstein): NO rompe (rect=True, wc=True, beta 24/16).
+  Por tanto la premisa "ambos ejes puros rompen" es False y la regla estricta
+  preinscrita NO adopta H_NORMALIDAD_PERM3.
+
+Medicion exploratoria exacta adicional (R5/Z27, 30 subgrupos de P(U_9^3)):
+  Exhaustivamente sobre los 30 subgrupos C_2^2 x C_3^2:
+  rectangular + peso constante sii la proyeccion 2-primaria H_2 es trivial o
+  C_2^2 (12/30 pasan, 18/30 fallan; todos los fallos tienen H_2 una linea
+  de orden 2). H_NORMALIDAD_PERM3 es suficiente pero no necesaria.
+  Se etiqueta H_FRONTERA_2PRIMARIA como regularidad medida en R5, no teorema
+  general.
+
+Anatomia de las 36 celdas criticas:
+  P(C_2^3) sat: 3 x K_(4,3), 12 bloques, 9 orbitas, 36 HNF; estabilizadores
+  triviales; P(C_3^3) en 12 bloques: 4 orbitas de tamano 3; P(U_9^3) en 36
+  formas: 1 orbita de tamano 36.
+  P(C_3^3) 445: 6 x K_(3,2), 18 bloques de tamano 2, 12 orbitas de tamano 3,
+  36 HNF; todas fuera de 117 sat (la saturacion no corta bloques ni orbitas);
+  P(C_2^3) sobre 36 formas: 9 orbitas de tamano 4; P(U_9^3): 3 orbitas de 12.
+  Firmas R16 exactas: crit3 usa {R5F050:18,R5F058:36,R5F063:162}; crit2 usa
+  {R5F012:36,R5F015:72,R5F021:108}; ambas exclusivas fuera de su conjunto.
+
+Contenido:
+  sonda_h_ronda23.py        — verificacion 9 grupos + censo 30 + anatomia.
+  resultado_h_ronda23.json  — resultados completos y firmas exactas.
+  NOTA_H_RONDA23.md         — hipotesis, tablas, demarcacion, conexiones.
+  salida_h_ronda23.txt      — log final (ALL_CHECKS_PASSED, 3.03 s).
+  test_ronda23.py           — 11 tests unittest (RC 0, 0.001 s).
+  clases_r16_445.json       — entrada compacta de clases exactas R16.
+  ORIGEN_RONDA23.txt        — este archivo.
+  SHA256SUMS_h_ronda23.txt  — sellos de los 5 archivos nucleares.
+  MANIFEST.sha256           — hashes de todos los ficheros del directorio.
+
+Estado:
+  Sin cambios en repos de producto, sin commit ni push.
+  Ronda 22 permanece byte-identica (MANIFEST.sha256 verificado OK).
+  Held-out (5,2,3): 2607 formas verificadas, Delta(U_25) trivial, U_25=C4xC5;
+  bloques pendientes de clases exactas R16 para p=5.

@@ -1,0 +1,34 @@
+{
+  "title": "R22-R25: Exact R16 classes, minimal blocks and the (5,2,3) diagonal criterion",
+  "description": "<p>Sealed exact enumerations over Z/125 (p=5, K=2, m=3): 2607 HNF forms and 775 saturated forms; 17 exact R16 classes (2590 exact isomorphism tests, 0 failures); 1156 minimal blocks; census of 120 subgroups of C4^2 x C5^2 with exactly 6 diagonal subgroups passing rect & wc, of orders 1, 2, 4, 5, 10, 20. The package also includes R22/R23 geometric and block-anatomy rounds, records the falsification of the R23 preregistered held-out prediction, and verifies the R25 criterion rect & wc &lt;=&gt; G subset D in (5,2,3) with an explicit R5/Z27 counterexample. Results are exact measurements in the declared universes, not general theorems.</p><p>Code and tests: GPL-3.0-or-later. Notes, JSON results, manifests and data: CC-BY-4.0.</p>",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "gpl-3.0-or-later",
+  "language": "eng",
+  "version": "v1.0.0",
+  "publication_date": "2026-12-22",
+  "creators": [
+    {
+      "name": "Román Martínez, José Alexis",
+      "orcid": "0009-0001-9116-075X"
+    }
+  ],
+  "keywords": [
+    "exact enumeration",
+    "finite abelian groups",
+    "Hermite normal form",
+    "R16 classes",
+    "minimal blocks",
+    "subgroup census",
+    "diagonal criterion",
+    "reproducible research"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/alexisromtz-lab/r22-r25-diagonal-criterion",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "software"
+    }
+  ]
+}

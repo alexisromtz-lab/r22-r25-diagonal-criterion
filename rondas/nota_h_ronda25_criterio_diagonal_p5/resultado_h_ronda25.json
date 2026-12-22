@@ -1,0 +1,151 @@
+{
+ "meta": {
+  "ronda": 25,
+  "fecha": "2026-12-22",
+  "tema": "corolario diagonal exacto en (5,2,3) y contraste R5",
+  "entradas": [
+   "R24 resultado_h_ronda24.json",
+   "R23 resultado_h_ronda23.json"
+  ],
+  "verificacion_manifiestos": [
+   {
+    "dir": "/Users/marlene/archivo-frio/nota_h_ronda24_heldout_p5_523",
+    "manifest_sha256": "c428c411bc45a33618dd14d89ac6998169a9a687024a1ba9bc92763c043c8069",
+    "resultado_sha256": "83c7d787e057afca447d89e77c80169d9a4106b6e19d396c7b6545421b065d41"
+   },
+   {
+    "dir": "/Users/marlene/archivo-frio/nota_h_ronda23_normalidad_perm3",
+    "manifest_sha256": "3a78fdd35469ff1673cc1462ce98fb2594c1bf9157222293556ebcfa755c3f39",
+    "resultado_sha256": "f265cc5e09986b22c909e8e9d57978f32727fe91608e11dcfb7d283ebdc7bc56"
+   }
+  ]
+ },
+ "r24_p5": {
+  "n_subgrupos": 120,
+  "D_orden": 20,
+  "D_subgrupos": 6,
+  "D_subgrupos_ordenes": [
+   1,
+   2,
+   4,
+   5,
+   10,
+   20
+  ],
+  "in_D": 6,
+  "pasan": 6,
+  "in_D_y_pasan": 6,
+  "in_D_y_fallan": 0,
+  "fuera_D_y_pasan": 0,
+  "equivalencia_rect_wc_iff_G_sub_D": true,
+  "D_detalle": [
+   {
+    "orden": 1,
+    "H2": "1",
+    "H3": "1",
+    "beta": 0,
+    "beta_sat": 0,
+    "passed": true
+   },
+   {
+    "orden": 2,
+    "H2": "ord2:gen(24,24)",
+    "H3": "1",
+    "beta": 522,
+    "beta_sat": 246,
+    "passed": true
+   },
+   {
+    "orden": 4,
+    "H2": "ord4:gen(7,7)",
+    "H3": "1",
+    "beta": 783,
+    "beta_sat": 369,
+    "passed": true
+   },
+   {
+    "orden": 5,
+    "H2": "1",
+    "H3": "ord5:gen(6,6)",
+    "beta": 656,
+    "beta_sat": 384,
+    "passed": true
+   },
+   {
+    "orden": 10,
+    "H2": "ord2:gen(24,24)",
+    "H3": "ord5:gen(6,6)",
+    "beta": 850,
+    "beta_sat": 438,
+    "passed": true
+   },
+   {
+    "orden": 20,
+    "H2": "ord4:gen(7,7)",
+    "H3": "ord5:gen(6,6)",
+    "beta": 947,
+    "beta_sat": 465,
+    "passed": true
+   }
+  ]
+ },
+ "r23_r5": {
+  "n_subgrupos": 30,
+  "D_orden": 6,
+  "D_subgrupos": 4,
+  "D_subgrupos_ordenes": [
+   1,
+   2,
+   3,
+   6
+  ],
+  "in_D": 4,
+  "pasan": 12,
+  "in_D_y_pasan": 2,
+  "in_D_y_fallan": 2,
+  "fuera_D_y_pasan": 10,
+  "equivalencia_rect_wc_iff_G_sub_D": false,
+  "D_detalle": [
+   {
+    "orden": 1,
+    "H2": "1",
+    "H3": "1",
+    "beta": 0,
+    "beta_sat": 0,
+    "passed": true
+   },
+   {
+    "orden": 2,
+    "H2": "gen(1,8,8)",
+    "H3": "1",
+    "beta": 24,
+    "beta_sat": 12,
+    "passed": false
+   },
+   {
+    "orden": 3,
+    "H2": "1",
+    "H3": "gen(1,4,4)",
+    "beta": 24,
+    "beta_sat": 16,
+    "passed": true
+   },
+   {
+    "orden": 6,
+    "H2": "gen(1,8,8)",
+    "H3": "gen(1,4,4)",
+    "beta": 36,
+    "beta_sat": 20,
+    "passed": false
+   }
+  ]
+ },
+ "contraste": {
+  "R24_equivalencia_diagonal": true,
+  "R23_equivalencia_diagonal": false,
+  "R24_pasan": 6,
+  "R23_pasan": 12,
+  "R24_D_interseccion_pasan": 6,
+  "R23_D_interseccion_pasan": 2
+ }
+}

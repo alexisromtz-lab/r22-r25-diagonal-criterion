@@ -1,0 +1,26 @@
+// R24 held-out (5,2,3): forms=2607; clasificando R16 p=5...
+// firmas R16 distintas=17; refinando por isomorfismo exacto...
+// refinando grupo n_modules=7 tam=45
+// refinando grupo n_modules=8 tam=1
+// refinando grupo n_modules=10 tam=12
+// refinando grupo n_modules=11 tam=79
+// refinando grupo n_modules=12 tam=111
+// refinando grupo n_modules=13 tam=6
+// refinando grupo n_modules=17 tam=36
+// refinando grupo n_modules=18 tam=12
+// refinando grupo n_modules=20 tam=101
+// refinando grupo n_modules=21 tam=136
+// refinando grupo n_modules=22 tam=244
+// refinando grupo n_modules=23 tam=48
+// refinando grupo n_modules=24 tam=36
+// refinando grupo n_modules=24 tam=792
+// refinando grupo n_modules=25 tam=324
+// refinando grupo n_modules=26 tam=264
+// refinando grupo n_modules=28 tam=360
+// clases exactas=17; tests_iso=2590 noiso=0 unresolved=0
+// bloques=1156 sizes={1: 992, 3: 28, 4: 104, 11: 4, 31: 24, 45: 3, 192: 1} sat_blocks=127 sat_union_blocks=False diag_triv=True kernel_proj=1
+// grupos prereg: {'P_Spp_3': {'ord': 16, 'rect': False, 'wc': False, 'beta': 216, 'sat_beta': 90}, 'P_Sp_3': {'ord': 25, 'rect': False, 'wc': False, 'beta': 448, 'sat_beta': 128}, 'P_U25_3': {'ord': 400, 'rect': False, 'wc': False, 'beta': 172, 'sat_beta': 38}}
+// veredictos: {"diagonal_actua_trivial": true, "kernel_proyectivo_es_identidad": true, "dvis_constante_en_clase": false, "bloques_refinan_clases": true, "saturado_union_de_bloques": false, "equivariancia_R16_100_en_grupos_prereg": true, "P_Spp_3_rect_peso_constante": false, "P_Sp_3_rect_peso_constante": false, "P_U25_3_rect_peso_constante": false, "tres_grupos_prereg_rect_peso_constante": false, "H_FRONTERA_2PRIMARIA_depende_solo_H2": false, "rect_wc_consistentes_2607_775": true, "H_NORMALIDAD_PERM3_suficiente_en_censo_120": false, "H_NORMALIDAD_PERM3_necesaria_en_censo_120": false, "n_subgrupos": 120, "n_rect_peso_constante": 6, "n_no_rect": 114, "n_rect_no_perm3_invariantes": 5, "n_perm3_invariantes": 6, "censo_pasan_son_diagonales_1hh": true, "unresolved_exact_iso_tests": 0}
+// hipotesis preregistrada: FALSADA
+// ALL_CHECKS_PASSED
+// escrito /Users/marlene/archivo-frio/nota_h_ronda24_heldout_p5_523/resultado_h_ronda24.json en 140.95 s

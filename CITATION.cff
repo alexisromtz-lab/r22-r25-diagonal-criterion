@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software or its sealed datasets, please cite it as below."
+title: "R22-R25: Exact R16 classes, minimal blocks and the (5,2,3) diagonal criterion"
+abstract: >-
+  Reproducible exact enumerations over Z/125 (p=5, K=2, m=3): 2607 HNF forms,
+  775 saturated forms, 17 exact R16 classes (2590 exact isomorphism tests, zero
+  failures), 1156 minimal blocks, and the exhaustive census of 120 subgroups of
+  C4^2 x C5^2, where exactly the 6 diagonal subgroups pass rectangularity and
+  constant weight. The package includes the R22/R23 geometric and block-anatomy
+  rounds, records the falsification of the R23 preregistered held-out prediction,
+  and verifies the R25 criterion rect & wc <=> G subset D in (5,2,3), with an
+  explicit R5/Z27 counterexample. The results are exact measurements in the
+  declared universes, not general theorems.
+authors:
+  - family-names: "Román Martínez"
+    given-names: "José Alexis"
+    orcid: "https://orcid.org/0009-0001-9116-075X"
+type: software
+license: GPL-3.0-or-later
+repository-code: "https://github.com/alexisromtz-lab/r22-r25-diagonal-criterion"
+keywords:
+  - exact enumeration
+  - finite abelian groups
+  - HNF
+  - R16 classes
+  - minimal blocks
+  - subgroup census
+  - diagonal criterion
+  - reproducible research
+version: "1.0.0"
+date-released: "2026-12-22"

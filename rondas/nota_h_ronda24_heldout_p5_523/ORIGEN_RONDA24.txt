@@ -1,0 +1,60 @@
+ORIGEN ARCHIVO — RONDA 24 (held-out (5,2,3), clases R16 p=5 y censo 120)
+
+Fecha: 2026-12-21
+Tipo: medicion held-out preregistrada + clases exactas + censo exhaustivo + recibo + pruebas
+
+Origen de trabajo:
+  /private/tmp/commandcode-503/-Users-marlene/2bd313e7-5cf1-45b2-ac08-d09db5103864/scratchpad
+Dependencias heredadas (R16/R14/R18/R8), copiadas byte a byte desde el
+scratchpad de la pestana 8:
+  lib/verificador_h_unif.py
+  lib/sonda_h_snf_truncada.py
+  lib/sonda_h_howell_necesidad.py
+  lib/sonda_h_howell_perm.py
+  lib/module_ops_hnf.py
+  lib/sonda_h_ronda14.py
+  lib/sonda_h_ronda16.py
+  (ver LIB_SHA256SUMS.txt)
+
+Destino durable:
+  /Users/marlene/archivo-frio/nota_h_ronda24_heldout_p5_523/
+
+Hipotesis preregistrada (R23, preregistro_heldout.candidato_523):
+  En (5,2,3) la rectangularidad depende de la proyeccion 2-primaria S_{p'},
+  no de la Perm(3)-normalidad; S_p puro (Bockstein) no deberia romper por si
+  solo. En R5 la frontera 2-primaria era una regularidad medida, no teorema.
+
+Resultado literal:
+  - 2607 HNF validas; 775 saturadas D_vis=(0,0,2).
+  - 17 clases exactas R16 para p=5 (2590 tests de iso exacto; 0 no-iso,
+    0 sin resolver); D_vis no constante por clase.
+  - 1156 bloques minimos R16 ({1:992,3:28,4:104,11:4,31:24,45:3,192:1});
+    127 bloques tocados por el saturado; saturado no es union de bloques.
+  - P(S_{p'}^3) orden 16: rect=False, wc=False, beta=216 (sat 90).
+  - P(S_p^3) orden 25: rect=False, wc=False, beta=448 (sat 128).
+  - P(U_25^3) orden 400: rect=False, wc=False, beta=172 (sat 38).
+  - Censo de 120 subgrupos de C4^2 x C5^2: 6 pasan rect∧wc, 114 no.
+    Los 6 que pasan son exactamente los diagonales {(1,h,h): h en H<=U_25}
+    de ordenes 1,2,4,5,10,20.
+  - H_FRONTERA_2PRIMARIA (depende solo de H2): False.
+  - Perm(3): 6 invariantes; suficiente=False, necesaria=False.
+  - Hipotesis preregistrada: FALSADA.
+
+Contenido:
+  sonda_h_ronda24.py         - enumerador HNF p=5, clases, bloques, grupos,
+                               censo 120, verificacion y salida JSON.
+  resultado_h_ronda24.json   - resultados completos, miembros de clases,
+                               grupos preregistrados y 120 subgrupos.
+  NOTA_H_RONDA24.md          - hipotesis, tablas, demarcacion, reproduccion.
+  salida_h_ronda24.txt       - log literal (ALL_CHECKS_PASSED, ~141 s).
+  test_ronda24.py            - 5 tests unittest (RC 0).
+  lib/                       - 7 dependencias R16/R14/R18/R8 byte-identicas.
+  LIB_SHA256SUMS.txt         - sellos de lib/.
+  SHA256SUMS_h_ronda24.txt   - sellos de los archivos nucleares.
+  MANIFEST.sha256            - hashes de todos los ficheros de la ronda.
+
+Estado:
+  Sin cambios en repos de producto, sin commit ni push.
+  R22 y R23 permanecen sin cambios; su MANIFEST.sha256 verifica OK.
+  El gap preregistrado de R23 para p=5 queda cerrado; la prediccion se
+  falsa y se documenta sin reinterpretarla.
