@@ -1,4 +1,19 @@
-# r22-r25-diagonal-criterion
+# RETRACTADO — r22-r25-diagonal-criterion (errata de dimensión)
+
+> **ERRATA OBLIGATORIA (2026-12-22):** este paquete contiene la R24 y R25
+> antiguas, **invalidadas** porque el cierre se calculó con `d=3` en lugar de
+> `d=5`. No deben citarse las 17 clases, 1156 bloques, el censo 6/120 ni la
+> equivalencia `G ⊆ D`.
+>
+> **Versión corregida:** <https://github.com/alexisromtz-lab/geometria-modulos-r22-r25>
+> · **DOI corregido:** <https://doi.org/10.5281/zenodo.25541118>
+> (concepto <https://doi.org/10.5281/zenodo.25541117>).
+>
+> El DOI antiguo <https://doi.org/10.5281/zenodo.25538431> quedó retractado.
+> Los archivos de este repositorio/tag `v1.0.0` se conservan sólo como
+> evidencia histórica de la medición inválida.
+
+# Paquete histórico (inválido)
 
 Sealed, reproducible exact enumerations for the `(5,2,3)` held-out census:
 R16 classes for `p=5`, minimal blocks, the 120-subgroup census of

@@ -1,16 +1,14 @@
 cff-version: 1.2.0
-message: "If you use this software or its sealed datasets, please cite it as below."
-title: "R22-R25: Exact R16 classes, minimal blocks and the (5,2,3) diagonal criterion"
+message: "RETRACTADO por errata de dimensión (d=3 vs d=5). No citar; usar la versión corregida geometria-modulos-r22-r25, DOI 10.5281/zenodo.25541118."
+title: "RETRACTADO — R22-R25: Exact R16 classes, minimal blocks and the (5,2,3) diagonal criterion (errata d=3)"
 abstract: >-
-  Reproducible exact enumerations over Z/125 (p=5, K=2, m=3): 2607 HNF forms,
-  775 saturated forms, 17 exact R16 classes (2590 exact isomorphism tests, zero
-  failures), 1156 minimal blocks, and the exhaustive census of 120 subgroups of
-  C4^2 x C5^2, where exactly the 6 diagonal subgroups pass rectangularity and
-  constant weight. The package includes the R22/R23 geometric and block-anatomy
-  rounds, records the falsification of the R23 preregistered held-out prediction,
-  and verifies the R25 criterion rect & wc <=> G subset D in (5,2,3), with an
-  explicit R5/Z27 counterexample. The results are exact measurements in the
-  declared universes, not general theorems.
+  RETRACTADO (2026-12-22). Este paquete contiene la R24 y R25 antiguas,
+  invalidadas por un error de dimensión (d=3 en lugar de d=5). No deben
+  citarse las 17 clases, 1156 bloques, el censo 6/120 ni la equivalencia
+  G ⊆ D. La versión corregida es
+  https://github.com/alexisromtz-lab/geometria-modulos-r22-r25 con DOI
+  10.5281/zenodo.25541118 (concepto 10.5281/zenodo.25541117). El DOI de este
+  registro, 10.5281/zenodo.25538431, quedó retractado.
 authors:
   - family-names: "Román Martínez"
     given-names: "José Alexis"
