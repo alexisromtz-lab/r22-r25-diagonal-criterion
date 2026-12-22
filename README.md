@@ -6,6 +6,10 @@ R16 classes for `p=5`, minimal blocks, the 120-subgroup census of
 
 **Version:** v1.0.0 · 2026-12-22. Exact integer/rational arithmetic, pure Python stdlib.
 
+**DOI (v1.0.0):** [10.5281/zenodo.25538431](https://doi.org/10.5281/zenodo.25538431) · **Concept DOI:** [10.5281/zenodo.25538430](https://doi.org/10.5281/zenodo.25538430)
+
+Repository: <https://github.com/alexisromtz-lab/r22-r25-diagonal-criterion>
+
 ## Results at a glance
 
 | Round | Measured result |

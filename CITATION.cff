@@ -29,3 +29,8 @@ keywords:
   - reproducible research
 version: "1.0.0"
 date-released: "2026-12-22"
+doi: "10.5281/zenodo.25538431"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25538430"
+    description: "Concept DOI of this software: it always resolves to the most recent deposited version; the doi above names v1.0.0 itself."
